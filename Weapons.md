@@ -1,1 +1,0 @@
-Shows and tells the current developed weapons
