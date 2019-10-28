@@ -1,1 +1,0 @@
-These fast reloading small handy dandy guns are perfect for fast characters!
