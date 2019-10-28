@@ -1,1 +1,0 @@
-These small handguns are both fast and fast at reloading.
